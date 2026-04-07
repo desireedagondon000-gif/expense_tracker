@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Expense Tracker</title>
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1><i class="fa-solid fa-wallet"></i> Expense Tracker</h1>
+
+    <!-- Balance -->
+    <div class="balance">
+        <h2><i class="fa-solid fa-scale-balanced"></i> Balance</h2>
+        <p id="balance">₱0</p>
+    </div>
+
+    <!-- Sections -->
+    <div class="sections">
+
+        <!-- Income -->
+        <div class="section income-section">
+            <h3><i class="fa-solid fa-arrow-up"></i> Income</h3>
+            <div class="form-group">
+                <input type="text" id="income-text" placeholder="Description of income">
+                <input type="number" id="income-amount" placeholder="Amount (₱)">
+                <select id="income-category">
+                    <option value="Allowance">Allowance</option>
+                    <option value="Salary">Salary</option>
+                    <option value="Gift">Gift</option>
+                    <option value="Other">Other</option>
+                </select>
+                <button id="add-income"><i class="fa-solid fa-plus"></i> Add Income</button>
+            </div>
+            <ul id="income-list"></ul>
+        </div>
+
+        <!-- Expenses -->
+        <div class="section expense-section">
+            <h3><i class="fa-solid fa-arrow-down"></i> Expenses</h3>
+            <div class="form-group">
+                <input type="text" id="expense-text" placeholder="Description of expense">
+                <input type="number" id="expense-amount" placeholder="Amount (₱)">
+                <select id="expense-category">
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Other">Other</option>
+                </select>
+                <button id="add-expense"><i class="fa-solid fa-plus"></i> Add Expense</button>
+            </div>
+            <ul id="expense-list"></ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- Custom Modal -->
+<div id="custom-modal" class="modal">
+    <div class="modal-content">
+        <p id="modal-message">Message goes here</p>
+        <div class="modal-buttons">
+            <button id="modal-ok">OK</button>
+            <button id="modal-cancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
